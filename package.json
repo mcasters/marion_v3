@@ -1,5 +1,13 @@
 {
   "name": "marion_v3",
+  "homepage": "https://marioncasters.fr",
+  "version": "3.0.0",
+  "description": "Marion Casters portfolio application",
+  "repository": "marion_v3",
+  "keywords": [],
+  "author": "Marion Casters",
+  "license": "ISC",
+  "main": "server.js",
   "private": true,
   "type": "module",
   "scripts": {

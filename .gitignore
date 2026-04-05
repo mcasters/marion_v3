@@ -1,7 +1,11 @@
 .DS_Store
 .env
+package-lock.json
 /node_modules/
+*.tsbuildinfo
 
 # React Router
 /.react-router/
 /build/
+
+/notes/
